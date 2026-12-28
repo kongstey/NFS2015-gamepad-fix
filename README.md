@@ -7,9 +7,9 @@ If your gamepad controls in Need for Speed (2015) feel broken — the car turns 
 
 1. Close the game and the launcher (EA App / Steam).
 2. Back up your current `PROFILEOPTIONS_profile`.
-3. Copy `PROFILEOPTIONS_profile` from this repo to:
+3. Copy `PROFILEOPTIONS_profile` from this repo to: Documents\Need For Speed\settings\
 
-If your Documents folder is synced with OneDrive, look here instead:
+If your Documents folder is synced with OneDrive, look here instead: OneDrive\Documents\Need For Speed\settings\
 
 Can't find it? Just search your drive for `PROFILEOPTIONS_profile` or `Need For Speed\settings`.
 
